@@ -1,0 +1,1 @@
+The app is used via the standard input. The user is provided with menus and options to choose from at every step, so the game controls are really simple.
